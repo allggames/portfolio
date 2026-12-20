@@ -346,15 +346,15 @@ const portfolio ={
       ]
     },
     {
-      "brand": "Club del Funk",
-      "label": "Eventos",
+      "brand": "Fraternidad Club / FDD",
+      "label": "Comunicación de eventos",
       "images": [
         {
-          "src": "assets/cdf-campaigns-2.jpg",
-          "caption": "Ibiza · Entradas",
+          "src": "assets/fdd-3.jpg",
+          "caption": "Canje de pulseras VIP y Ultra",
           "w": 844,
           "h": 1500,
-          "title": "Ibiza · Entradas"
+          "title": "Canje de pulseras VIP y Ultra"
         }
       ]
     },
