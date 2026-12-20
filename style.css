@@ -150,3 +150,8 @@ body{
 /* Áreas táctiles más cómodas */
 .service-card a{display:inline-flex;align-items:center;min-height:44px;padding-top:0}
 footer a{display:inline-flex;align-items:center;min-height:44px}@media(max-width:650px){.mobile-menu,.tab,.link-btn,.game .link-btn{min-height:44px}}
+
+/* Resultados de los juegos HOST */
+.host-results.games-results{margin:16px 0 0;background:linear-gradient(125deg,#2a1d24,#6b2a2a)}
+@media(max-width:900px){.host-results{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:650px){.results-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:14px 13px}.stat strong{font-size:clamp(28px,9vw,44px)}}
