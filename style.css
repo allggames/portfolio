@@ -109,3 +109,9 @@ body{
 .data-flow div{background:var(--paper);border-color:#dbc1d2}
 .hero-actions .button:not(.primary){background:var(--paper)}
 @media(max-width:760px){.header nav,.mobile-menu{background:#f7edf3}}
+
+/* Mejoras 2026-12: "Ver más" en juegos y email en contacto */
+.games-more{display:flex;justify-content:center;margin-top:24px}
+.games-more[hidden]{display:none}
+.contact-panel .button.contact-email{background:transparent;border-color:#ffffff59;color:#fff;min-height:48px;padding:12px 19px;margin-top:10px}
+.contact-panel .button.contact-email:hover{background:#ffffff14;border-color:#fff;color:#fff}
