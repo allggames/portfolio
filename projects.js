@@ -19,7 +19,6 @@ const portfolio ={
         "WhatsApp"
       ],
       "link": "https://allggames.github.io/host-menu/",
-      "code": "https://github.com/allggames/host-menu",
       "kind": "Desarrollo web",
       "linkLabel": "Abrir menú digital"
     },
@@ -41,7 +40,6 @@ const portfolio ={
         "Autenticación"
       ],
       "link": "https://allggames.github.io/host-menu/admin/",
-      "code": "https://github.com/allggames/host-menu/tree/main/admin",
       "kind": "Panel privado",
       "description": "Panel de gestión del catálogo, clientes y fidelización.",
       "linkLabel": "Abrir administrador del menú",
@@ -66,7 +64,6 @@ const portfolio ={
       ],
       "link": "https://allggames.github.io/host-raspa-y-gana/admin/",
       "linkLabel": "Abrir administrador de juegos",
-      "code": "https://github.com/allggames/host-raspa-y-gana/tree/main/admin",
       "kind": "Panel privado",
       "private": true
     },
@@ -91,7 +88,6 @@ const portfolio ={
         "Auth"
       ],
       "link": "https://allggames.github.io/publicas-fiesta/",
-      "code": "https://github.com/allggames/publicas-fiesta",
       "kind": "Desarrollo web",
       "linkLabel": "Abrir portal de públicas"
     },
@@ -112,7 +108,6 @@ const portfolio ={
         "Prototipo"
       ],
       "link": null,
-      "code": null,
       "kind": "Prototipo"
     },
     {
@@ -132,7 +127,6 @@ const portfolio ={
         "API"
       ],
       "link": null,
-      "code": "https://github.com/allggames/atenea-web",
       "kind": "Prototipo"
     }
   ],
@@ -141,7 +135,6 @@ const portfolio ={
       "title": "Raspá y ganá",
       "brand": "HOST",
       "summary": "Raspaditas digitales, códigos QR únicos, premios, vencimientos y canjes.",
-      "code": "https://github.com/allggames/host-raspa-y-gana",
       "link": "https://allggames.github.io/host-raspa-y-gana/",
       "private": false,
       "preview": "assets/games/host-raspa-y-gana.jpg"
@@ -150,7 +143,6 @@ const portfolio ={
       "title": "Ruleta de premios",
       "brand": "HOST",
       "summary": "Animaciones, premios ponderados, participación diaria y gestión de resultados.",
-      "code": null,
       "link": "https://allggames.github.io/ruletahost/",
       "private": true,
       "preview": "assets/host-wheel-1.jpg",
@@ -160,7 +152,6 @@ const portfolio ={
       "title": "Calendario de Adviento",
       "brand": "HOST",
       "summary": "Calendario de 25 días con activación diaria y recuperación del premio.",
-      "code": "https://github.com/allggames/navidad-host",
       "link": "https://allggames.github.io/navidad-host/",
       "private": false,
       "preview": "assets/games/navidad-host.jpg"
@@ -169,7 +160,6 @@ const portfolio ={
       "title": "Prode HOST",
       "brand": "HOST",
       "summary": "Formulario de predicción deportiva, validación de datos y envío a Google Sheets.",
-      "code": "https://github.com/allggames/prodehost",
       "link": null,
       "private": false,
       "preview": "assets/games/prodehost.jpg"
@@ -180,7 +170,6 @@ const portfolio ={
       "title": "Ruleta de premios",
       "brand": "Atenea",
       "summary": "Ruleta interactiva, pantalla de carga y resultados.",
-      "code": "https://github.com/allggames/ruletaat",
       "link": "https://allggames.github.io/ruletaat/",
       "private": false,
       "preview": "assets/games/ruletaat.jpg"
@@ -189,7 +178,6 @@ const portfolio ={
       "title": "Elegí una estrella",
       "brand": "Atenea",
       "summary": "Selección interactiva con cielo animado y pantalla de carga.",
-      "code": "https://github.com/allggames/elegituestrellaat",
       "link": null,
       "private": false,
       "preview": "assets/games/elegituestrellaat.jpg"
@@ -198,7 +186,6 @@ const portfolio ={
       "title": "Duckat",
       "brand": "Atenea y afines",
       "summary": "Juego arcade de feria con blancos móviles y contador de puntuación.",
-      "code": "https://github.com/allggames/duckat",
       "link": null,
       "private": false,
       "preview": "assets/games/duckat.jpg",
@@ -208,7 +195,6 @@ const portfolio ={
       "title": "Spartan Glory",
       "brand": "Atenea y afines",
       "summary": "Juego de movimiento y obstáculos con canvas y estética espartana.",
-      "code": "https://github.com/allggames/flappyspartan",
       "link": null,
       "private": false,
       "preview": "assets/games/flappyspartan.jpg",
@@ -218,7 +204,6 @@ const portfolio ={
       "title": "Reserva de Cristal",
       "brand": "Atenea y afines",
       "summary": "Dinámica de selección de diamantes con efectos animados.",
-      "code": "https://github.com/allggames/bovedadecristalagos",
       "link": null,
       "private": false,
       "preview": "assets/games/bovedadecristalagos.jpg"
@@ -227,7 +212,6 @@ const portfolio ={
       "title": "Dados del Tesoro",
       "brand": "Atenea",
       "summary": "Dados interactivos y escenas 3D desarrolladas con Three.js.",
-      "code": "https://github.com/allggames/dadosateneaagos",
       "link": null,
       "private": false,
       "preview": "assets/atenea-5.jpg",
@@ -237,7 +221,6 @@ const portfolio ={
       "title": "Reserva de Campeones",
       "brand": "Atenea y afines",
       "summary": "Selección de pelotas con temática futbolística.",
-      "code": "https://github.com/allggames/ballonagos",
       "link": null,
       "private": false,
       "preview": "assets/games/ballonagos.jpg"
@@ -246,7 +229,6 @@ const portfolio ={
       "title": "Prode Atenea",
       "brand": "Atenea",
       "summary": "Formulario de pronósticos con integración a Google Sheets.",
-      "code": "https://github.com/allggames/prodeatenea",
       "link": null,
       "private": false,
       "preview": "assets/games/prodeatenea.jpg"
@@ -255,7 +237,6 @@ const portfolio ={
       "title": "Golpea al Topo",
       "brand": "Atenea",
       "summary": "Juego de reacción con puntuación y tiempo restante.",
-      "code": "https://github.com/allggames/whackamole",
       "link": null,
       "private": false,
       "preview": "assets/games/whackamole.jpg"
@@ -264,7 +245,6 @@ const portfolio ={
       "title": "Laberinto del Tesoro",
       "brand": "Atenea",
       "summary": "Juego de laberinto con una interfaz adaptada a la temática.",
-      "code": "https://github.com/allggames/laberintoatenea",
       "link": null,
       "private": false,
       "preview": "assets/games/laberintoatenea.jpg"
@@ -273,7 +253,6 @@ const portfolio ={
       "title": "Cofre de premios",
       "brand": "Atenea",
       "summary": "Flujo de ingreso de usuario y apertura animada de un cofre.",
-      "code": "https://github.com/allggames/cofretemplo",
       "link": null,
       "private": false,
       "preview": "assets/games/cofretemplo.jpg",
@@ -285,7 +264,6 @@ const portfolio ={
       "title": "Tateti de la suerte",
       "brand": "Nexus / afines",
       "summary": "Partidas contra un oponente automático y marcador.",
-      "code": "https://github.com/allggames/tateti",
       "link": null,
       "private": false,
       "preview": "assets/games/tateti.jpg",
@@ -295,7 +273,6 @@ const portfolio ={
       "title": "Dado Fugitivo",
       "brand": "Spirita",
       "summary": "Desafío con dados y escenas tridimensionales.",
-      "code": "https://github.com/allggames/encontraeldadoagos",
       "link": null,
       "private": false,
       "preview": "assets/games/encontraeldadoagos.jpg",
@@ -305,7 +282,6 @@ const portfolio ={
       "title": "Arcoíris de luces",
       "brand": "Experimento interactivo",
       "summary": "Guirnalda digital con elementos SVG interactivos.",
-      "code": "https://github.com/allggames/lucesestrelladas",
       "link": null,
       "private": false,
       "preview": "assets/games/lucesestrelladas.jpg"
@@ -314,7 +290,6 @@ const portfolio ={
       "title": "Elegí una estrella",
       "brand": "Versión alternativa",
       "summary": "Selección de estrellas con canvas, efectos y animaciones.",
-      "code": "https://github.com/allggames/elegituestrella",
       "link": null,
       "private": false,
       "preview": "assets/games/elegituestrella.jpg"
@@ -323,7 +298,6 @@ const portfolio ={
       "title": "Pascua",
       "brand": "Experiencia temática",
       "summary": "Proyecto HTML de la serie de experiencias de Pascua.",
-      "code": "https://github.com/allggames/pascua",
       "link": null,
       "private": false,
       "preview": "assets/games/pascua.jpg"
