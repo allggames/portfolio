@@ -177,16 +177,6 @@ const portfolio ={
   ],
   "atenea_games": [
     {
-      "title": "Raspá y ganá",
-      "brand": "Atenea",
-      "summary": "Cupón digital con interacción de raspado y pantalla inicial.",
-      "code": null,
-      "link": null,
-      "private": true,
-      "preview": "assets/games/atenea-raspa.jpg",
-      "previewKind": "Arte de campaña"
-    },
-    {
       "title": "Ruleta de premios",
       "brand": "Atenea",
       "summary": "Ruleta interactiva, pantalla de carga y resultados.",
@@ -232,15 +222,6 @@ const portfolio ={
       "link": null,
       "private": false,
       "preview": "assets/games/bovedadecristalagos.jpg"
-    },
-    {
-      "title": "Huevos de Pascua",
-      "brand": "Atenea",
-      "summary": "Experiencia temática de selección interactiva.",
-      "code": "https://github.com/allggames/ateneapascuas",
-      "link": null,
-      "private": false,
-      "preview": "assets/games/ateneapascuas.jpg"
     },
     {
       "title": "Dados del Tesoro",
