@@ -342,67 +342,6 @@ const portfolio ={
           "w": 844,
           "h": 1500,
           "title": "Lanzamiento · Menú digital"
-        },
-        {
-          "src": "assets/host-wheel-1.jpg",
-          "caption": "Ruleta de premios",
-          "w": 844,
-          "h": 1500,
-          "title": "Ruleta de premios"
-        }
-      ]
-    },
-    {
-      "brand": "Fraternidad Club / FDD",
-      "label": "Comunicación de eventos",
-      "images": [
-        {
-          "src": "assets/fdd-3.jpg",
-          "caption": "Canje de pulseras VIP y Ultra",
-          "w": 844,
-          "h": 1500,
-          "title": "Canje de pulseras VIP y Ultra"
-        },
-        {
-          "src": "assets/fdd-2.jpg",
-          "caption": "Ingresos anticipados",
-          "w": 844,
-          "h": 1500,
-          "title": "Ingresos anticipados"
-        },
-        {
-          "src": "assets/fdd-6.jpg",
-          "caption": "Entrada y DNI",
-          "w": 1254,
-          "h": 1254,
-          "title": "Entrada y DNI"
-        }
-      ]
-    },
-    {
-      "brand": "Atenea",
-      "label": "Campañas",
-      "images": [
-        {
-          "src": "assets/atenea-5.jpg",
-          "caption": "Dados del Tesoro",
-          "w": 844,
-          "h": 1500,
-          "title": "Dados del Tesoro"
-        },
-        {
-          "src": "assets/atenea-topo.jpg",
-          "caption": "Golpea al Topo",
-          "w": 1000,
-          "h": 1500,
-          "title": "Golpea al Topo"
-        },
-        {
-          "src": "assets/atenea-primavera.jpg",
-          "caption": "Sorteo Primavera",
-          "w": 844,
-          "h": 1500,
-          "title": "Sorteo Primavera"
         }
       ]
     }
