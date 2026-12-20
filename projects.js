@@ -128,6 +128,27 @@ const portfolio ={
       ],
       "link": null,
       "kind": "Prototipo"
+    },
+    {
+      "id": "atenea-transferencias",
+      "brand": "Atenea",
+      "title": "Plataforma de gestión de transferencias",
+      "summary": "Sistema web de registro, control y conciliación de transferencias integrado con Google Sheets.",
+      "features": [
+        "Dashboard con indicadores de las últimas 24 horas y actualización automática",
+        "Registro de nuevas transferencias y anotaciones",
+        "Carga de datos y archivos CSV de billetera",
+        "Conciliación de movimientos: coincidencias, pendientes y sin match",
+        "Reportes de control y gestión de cierre"
+      ],
+      "stack": [
+        "Google Apps Script",
+        "Google Sheets",
+        "HTML",
+        "JavaScript"
+      ],
+      "link": null,
+      "kind": "Sistema de gestión"
     }
   ],
   "host_games": [
