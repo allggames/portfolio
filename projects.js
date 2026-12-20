@@ -264,7 +264,7 @@ const portfolio ={
       "title": "Tateti de la suerte",
       "brand": "Nexus / afines",
       "summary": "Partidas contra un oponente automático y marcador.",
-      "link": null,
+      "link": "https://allggames.github.io/tateti/",
       "private": false,
       "preview": "assets/games/tateti.jpg",
       "previewKind": "Pantalla inicial"
