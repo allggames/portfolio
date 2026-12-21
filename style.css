@@ -155,3 +155,18 @@ footer a{display:inline-flex;align-items:center;min-height:44px}@media(max-width
 .host-results.games-results{margin:16px 0 0;background:linear-gradient(125deg,#2a1d24,#6b2a2a)}
 @media(max-width:900px){.host-results{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:650px){.results-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:14px 13px}.stat strong{font-size:clamp(28px,9vw,44px)}}
+
+/* Flechas de interfaz dibujadas con CSS: no dependen de fuentes emoji. */
+.ui-arrow{display:inline-block;position:relative;width:1em;height:1em;flex:0 0 1em;color:inherit;vertical-align:middle;font-size:15px;line-height:1;margin:0}
+.ui-arrow::before,.ui-arrow::after{content:"";position:absolute;display:block;box-sizing:border-box}
+.ui-arrow--external::before{height:1.6px;width:85%;background:currentColor;border-radius:2px;left:7%;top:50%;transform:rotate(-45deg);transform-origin:center}
+.ui-arrow--external::after{width:59%;height:59%;top:9%;right:9%;border-top:1.6px solid currentColor;border-right:1.6px solid currentColor;border-radius:1px}
+.ui-arrow--right::before{height:1.6px;left:4%;right:8%;top:50%;transform:translateY(-50%);background:currentColor;border-radius:2px}
+.ui-arrow--right::after{width:49%;height:49%;right:9%;top:50%;border-top:1.6px solid currentColor;border-right:1.6px solid currentColor;transform:translateY(-50%) rotate(45deg);border-radius:1px}
+.button:has(.ui-arrow){gap:8px;text-align:center;min-width:0}
+.button-label{min-width:0}
+.service-card a{gap:6px}.service-card a .ui-arrow{margin-left:0;font-size:13px}
+.service-symbol .ui-arrow{font-size:23px}
+.ui-spark{display:block;width:21px;height:21px;position:relative;background:linear-gradient(currentColor,currentColor) center/1.8px 100% no-repeat,linear-gradient(currentColor,currentColor) center/100% 1.8px no-repeat;transform:rotate(22.5deg)}
+.ui-spark:after{content:"";position:absolute;inset:0;background:inherit;transform:rotate(45deg)}
+@media(max-width:650px){.contact-panel .contact-whatsapp{padding:12px 10px;gap:7px;font-size:clamp(12px,3.55vw,14px)}.contact-panel .contact-whatsapp .ui-arrow{font-size:13px}.service-symbol .ui-arrow{font-size:20px}.ui-spark{width:18px;height:18px}}
